@@ -1,7 +1,7 @@
 # banco_time26
 # 🏦 Sistema Bancário Simples em PHP
 
-Projeto desenvolvido para a Feira em Grupo da disciplina de PHP.
+Projeto desenvolvido para a em Grupo da disciplina de PHP.
 
 O sistema simula transações bancárias básicas utilizando:
 - PHP
@@ -112,3 +112,13 @@ Este projeto simula um ambiente real de desenvolvimento em equipe utilizando ver
 ## 🏫 Desenvolvido por
 
 Turma 26 Fullstack Coude - Feira de santana Bahia
+
+
+#pull
+
+git branch checkout -b deyse_funcoes.php
+
+git branch
+
+*aonde tiver meu * é branch eu to
+
