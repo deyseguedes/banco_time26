@@ -122,3 +122,6 @@ git branch
 
 *aonde tiver meu * é branch eu to
 
+PARA FAZER O PULL 
+GIT PULL E O LINK DO REPOSITORIO
+
